@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kesin11-skills",
+  "description": "Skills shared from Kesin11's dotfiles repository.",
+  "repository": "https://github.com/Kesin11/dotfiles"
+}
