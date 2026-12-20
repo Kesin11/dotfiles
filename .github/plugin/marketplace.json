@@ -1,11 +1,11 @@
 {
-  "name": "kesin11-dotfiles",
+  "name": "kesin11-skills",
   "owner": {
     "name": "Kesin11"
   },
   "plugins": [
     {
-      "name": "dotfiles-skills",
+      "name": "kesin11-skills",
       "description": "Skills shared from Kesin11's dotfiles repository.",
       "source": "./.copilot"
     }

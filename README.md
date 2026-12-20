@@ -17,11 +17,11 @@ bash ~/dotfiles/brew-install.sh
 ## Copilot skills
 
 Install the skills as a plugin by adding `Kesin11/dotfiles` as a marketplace
-in the GitHub Copilot app, then installing `dotfiles-skills`. In Copilot CLI:
+in the GitHub Copilot app, then installing `kesin11-skills`. In Copilot CLI:
 
 ```bash
 copilot plugin marketplace add Kesin11/dotfiles
-copilot plugin install dotfiles-skills@kesin11-dotfiles
+copilot plugin install kesin11-skills@kesin11-skills
 ```
 
 Alternatively, install an individual skill with GitHub CLI:
