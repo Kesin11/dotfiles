@@ -48,8 +48,15 @@ Inspect:
 - Code-scanning and dependency-scanning freshness and failures.
 - Open Renovate and Dependabot pull requests, dashboards, rollups, update-job failures, checks, conflicts, and mergeability.
 - Open dependency, code-scanning, and secret-scanning alerts.
-- Open owner-authored implementation issues, excluding maintenance reports and dependency dashboards unless they contain an actionable request.
+- Open owner-authored implementation issues and issues the owner has explicitly
+  requested for implementation.
 - Existing repository-supported maintenance checks and documentation drift.
+
+During normal maintenance, implement only issues authored by the repository
+owner or explicitly requested for implementation by the owner. Treat
+third-party issues, bot dashboards, and notes without an implementation request
+as investigation-and-report-only items unless the owner explicitly authorizes
+implementation.
 
 Use this priority order:
 
@@ -90,6 +97,20 @@ services without explicit owner approval.
 Treat discovery, implementation, pull-request creation, and merging as separate
 phases. Complete only phases explicitly authorized for the run. Finding or
 validating a repair does not itself authorize a pull request or merge.
+
+When creating a pull request, classify it and apply existing labels according to
+the repository's label scheme:
+
+- Apply `security` to security repairs.
+- Apply `ci` to changes limited to CI configuration or behavior.
+- Apply `documentation` to documentation-only changes.
+- For all other changes, apply the SemVer impact label `major`, `minor`, or
+  `patch`.
+
+Dedicated categories take precedence over SemVer classification. Do not add a
+SemVer label when an applicable dedicated category exists. Apply all applicable
+dedicated labels that already exist. If a selected label does not exist, do not
+create it; report the missing label as follow-up work.
 
 ## 4. Review pull requests
 
