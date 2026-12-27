@@ -9,7 +9,7 @@ Classify each security or dependency finding as:
 - Present in the dependency graph but unreachable or otherwise inapplicable.
 
 Record package and version, dependency or call path, trust boundary, existing
-mitigation, disposition, next action, and recheck date.
+mitigation, disposition, and next action.
 
 Do not treat a scanner-only finding as a reconciled GitHub alert. Leave
 uncertain applicability open for owner review.
@@ -34,10 +34,9 @@ post-merge result as applicable. Also report:
   approval.
 - Security-alert classification and reconciliation state.
 - Self-review findings, tests, and checks.
-- Remaining risks, blockers, owner decisions, next actions, and recheck dates.
+- Remaining risks, blockers, owner decisions, and next actions.
 
-Use `blocked` or `deferred` only with an owner action, next step, and recheck
-date.
+Use `blocked` or `deferred` only with an owner action and next step.
 
 Do not claim completion while checks, review, cleanup, or alert reconciliation
 are still pending.

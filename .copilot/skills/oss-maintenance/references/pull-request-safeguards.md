@@ -17,7 +17,7 @@ These conditions must pass before any maintenance pull request can merge:
 
 Merge by default when every condition passes and the change is eligible under
 the authorization policy. Otherwise record each failed condition, next action,
-and recheck date.
+and required owner action.
 
 For agent-owned pull requests, also confirm that the change is a low-impact
 maintenance repair.
@@ -26,7 +26,7 @@ maintenance repair.
 
 Ensure any required Copilot review reaches a terminal state. Do not merge while
 it is pending, unavailable, or failed. Recheck for a bounded interval; then
-record it as a blocker with a recheck date.
+record it as a blocker with the next action.
 
 Classify every review comment as `valid`, `inapplicable`, or `deferred`:
 

@@ -56,6 +56,6 @@ When a gate fails, stop and record:
 - Any action that was eligible but not performed.
 - The governing rule and reason for stopping.
 - Required owner action or approval.
-- The next action and recheck date.
+- The next action.
 
 Do not bypass or silently downgrade the gate.

@@ -1,12 +1,12 @@
 ---
 name: oss-maintenance
-description: Maintain an open-source repository safely through scheduled or manual maintenance runs. Use for default-branch health, CI failures, Renovate and Dependabot backlogs, security and code-scanning alerts, owner-owned issues, dependency updates, and verified pull request review and merge work.
+description: Maintain an open-source repository safely through scheduled or manual maintenance runs. Use for default-branch health, CI failures, Renovate and Dependabot backlogs, security and code-scanning alerts, dependency updates, and verified pull request review and merge work.
 ---
 
 # OSS repository maintenance
 
 Keep the default branch healthy and leave every unresolved item with an
-assessment, next action, and recheck date. Discover repository-specific
+assessment and next action. Discover repository-specific
 commands and policies before acting; never copy assumptions from another
 repository.
 
@@ -59,23 +59,14 @@ Inspect:
 - Code-scanning and dependency-scanning freshness and failures.
 - Open Renovate and Dependabot pull requests, dashboards, rollups, update-job failures, checks, conflicts, and mergeability.
 - Open dependency, code-scanning, and secret-scanning alerts.
-- Open owner-authored implementation issues and issues the owner has explicitly
-  requested for implementation.
 - Existing repository-supported maintenance checks and documentation drift.
-
-During normal maintenance, implement only issues authored by the repository
-owner or explicitly requested for implementation by the owner. Treat
-third-party issues, bot dashboards, and notes without an implementation request
-as investigation-and-report-only items unless the owner explicitly authorizes
-implementation.
 
 Use this priority order:
 
 1. Default-branch failures and confirmed, reachable security issues.
 2. Dependency fixes required by security alerts.
 3. Stuck dependency updates and broken bot pull requests.
-4. Explicit owner issues.
-5. Tooling, maintenance, and documentation work.
+4. Tooling, maintenance, and documentation work.
 
 Assess reachability and applicability; do not dismiss alerts merely to reduce
 the count. Track findings and work items using the
@@ -103,6 +94,8 @@ When creating a pull request, classify it and apply existing labels according to
 the repository's label scheme:
 
 - Apply `security` to security repairs.
+- Apply `dependencies` to dependency update pull requests. This label may
+  coexist with `security`.
 - Apply `ci` to changes limited to CI configuration or behavior.
 - Apply `documentation` to documentation-only changes.
 - For all other changes, apply the SemVer impact label `major`, `minor`, or
@@ -110,8 +103,9 @@ the repository's label scheme:
 
 Dedicated categories take precedence over SemVer classification. Do not add a
 SemVer label when an applicable dedicated category exists. Apply all applicable
-dedicated labels that already exist. If a selected label does not exist, do not
-create it; report the missing label as follow-up work.
+dedicated labels that already exist, including `dependencies` and `security`
+when both apply. If a selected label does not exist, do not create it; report
+the missing label as follow-up work.
 
 ## 4. Review pull requests
 
